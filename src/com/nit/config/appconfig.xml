@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+	<bean id="etrc" class="com.nit.sbean.EventTicketRevenueCalculator">
+		<constructor-arg name="vipTickets" value="50"></constructor-arg>
+		<constructor-arg name="regularTickets" value="150"></constructor-arg>
+		<constructor-arg name="vipTicketPrice" value="1200"></constructor-arg>
+		<constructor-arg name="regularTicketPrice" value="500"></constructor-arg>
+	</bean>
+</beans>
